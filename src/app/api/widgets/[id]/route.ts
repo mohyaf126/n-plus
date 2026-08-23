@@ -11,8 +11,9 @@ export async function GET(
   const params = await context.params;
   const id = parseInt(params.id, 10);
   
-  // Artificial delay of 500ms to simulate network latency
-  await new Promise((resolve) => setTimeout(resolve, 500));
+  // Artificial delay between 400ms to 2000ms to simulate network latency
+  const randomDelay = Math.floor(Math.random() * (2000 - 400 + 1)) + 400;
+  await new Promise((resolve) => setTimeout(resolve, randomDelay));
   
   return NextResponse.json({
     id,
