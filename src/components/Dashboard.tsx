@@ -51,7 +51,7 @@ export default function Dashboard() {
       <div className="mb-8">
         <h1 className="text-4xl font-extrabold tracking-tight mb-2">Widget Dashboard</h1>
         <p className="text-gray-500 dark:text-gray-400">
-          Demonstrating the N+1 fetching problem. Notice the load time!
+          Demonstrating fetching problem. Notice the load time!
         </p>
         {!loading && fetchTime !== null && (
           <div className="mt-4 inline-block bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200 px-4 py-2 rounded-lg text-sm font-semibold">
